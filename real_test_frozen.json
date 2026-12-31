@@ -1,0 +1,40 @@
+{
+ "frozen": "2026-12-29 20:59:32",
+ "models": {
+  "raw_baseline_seed0": "92236bb0bad59ca640f4e089da468d807f03f95450d644f580bd343d9aca9295",
+  "raw_baseline_seed1": "07daa3c0e9e7e04ffc11e01908b055c788148e1f320c5300a817e78673f585b4",
+  "raw_baseline_seed2": "b883ba2076e2b4dc1f40634c1f0b6ee373defb71e2aefe51d4390d0ed52ef799",
+  "raw_contrast_seed0": "32cbb894e51ba745a21f99c135c5a78248904cd64f185dbbe9c381ecfff256aa",
+  "raw_contrast_seed1": "826d74900199431a2a39550fba007c6cbbc6bd77f075889be99fc4991bda6224",
+  "raw_contrast_seed2": "9bbfd74ca1ea69630808783429c1f22a9c69aa7d8ca03be196cdb76e61c8d366",
+  "processed_baseline_seed0": "2912fae84f7c6ecfb679464855983f7cc86cc3066a567be767b9d929a98391ec",
+  "processed_baseline_seed1": "e17ddce4da0bc8733b89d1fd3150a612615eb71191efbe600419e1aba7a75b32",
+  "processed_baseline_seed2": "1d2fda2c2561b208efabd8716c2f41cace81795c1e01c1dcbe81aca3e636c95b",
+  "processed_contrast_seed0": "6f0fe2a1917572b7602b3c5a52286814d525166b5453a4f83d23850fbee66689",
+  "processed_contrast_seed1": "f7da56b305d6fb03dcb7e97ddd6778bd484335c4c4c23f67c2f2afbb44f2d30a",
+  "processed_contrast_seed2": "67bf8c1c722fc1ba6fae421868637b0f6b7c4168de8ce8a057de20fbcf6d914c",
+  "max_baseline_seed0": "1428e90bdd0868cf5cf51ef287701783b2350fb8884b8926894c09495f466c6a",
+  "max_baseline_seed1": "92d82351181bdbe4e87889142eee4b2051269fce07c0b0fe52615958afc87631",
+  "max_baseline_seed2": "99cb1b87fa5a084b1b7689aa1237151aa484127583436900d363128209fa01b6",
+  "max_contrast_seed0": "9306b823f0ed52134a5597e3278030bdb69bed4e8b3816977c692142eb65ce62",
+  "max_contrast_seed1": "106b6c92aa56d142e58b4c2cd2df1916edfeb7b1bf25ebf21dcc9a3e09e9898c",
+  "max_contrast_seed2": "d27cdbb883cb1a7ac2b20a71a83b2c420d181ad618ce40953f51952d5950db72",
+  "average_baseline_seed0": "68b3eee42f0cc0ec619aba1abfcdef242720b3af94da8c9b06a323b3eb6b6f6b",
+  "average_baseline_seed1": "9e750552e7f7b52f991acf7448d864acd8a573a9f0f9e43974d46601c188f784",
+  "average_baseline_seed2": "11998118742c11e14c8fc1134a1d9fb886dbf809e43fb6616db7d09ef815c8e2",
+  "average_contrast_seed0": "00ca5a5435e25cd2420f11eb04bf30f9083c3b07d0707b68c37608f11a57da1e",
+  "average_contrast_seed1": "188ccb56b2cd81d7fded9c5fff33911030f6d4f0ca128fa2d3c6316d468dfcab",
+  "average_contrast_seed2": "98ea42d0d324be3ccbd663e78f08387b0abddff657041e92b184441d0347a2ee"
+ },
+ "code": {
+  "real_test.py": "b130d23ddc405473ca643503361f389437a5971c2ad7921512335dfdd6fc020f",
+  "label_objects.py": "5e510be04a0f198c232dae930532b1bdb42bc7f6ad3e8ec4ac0cb2a26cf1a1c3",
+  "mark_real.py": "a9829f3daacd7f255c2ddd5c39533c4ae6c5c4d2847d2be068b2b2ecbcf811a4",
+  "evaluate.py": "092c42a058111d0a48d9a1a924f827506dab7bd3a05c6f1370b3110c9f204297",
+  "scene.py": "b1abaa417a35ae90466754604a0b1cd059e5aa895d1ff2766e44c91b13898ffe",
+  "screw.py": "10ce8bd99e59d25f04982927d948622f342c2722118cb0b624f17d52f068ab75",
+  "drr.py": "291e149c990a4a9210ac307574edacbd72a3f36998077cb3be60dc8d7903f3b4",
+  "suggest_screw.py": "942d7f3fabd105627ad637aa866de478251cef9417893cae215862f20c73f1cf",
+  "make_dataset.py": "0cf662792b16f517da947fb2b7dea042965386f41e30e45f6a2467d346949b46"
+ }
+}

@@ -1,0 +1,24 @@
+normal CTs: 103, too short for the view: 16, used: 87
+
+PLACEMENT (one try per patient side)
+pelvic: failed 7 of 174 (4.0%)
+   accepted trajectories: 2.29% of 4000 random ones
+   shaft surface in bone: mean 98.7%, lowest 97.0%
+   length [mm] min/10%/median/90%/max: [ 60.  65.  80. 110. 120.]
+pedicle: failed 30 of 174 (17.2%)
+   accepted trajectories: 0.30% of 4000 random ones
+   shaft surface in bone: mean 98.9%, lowest 97.1%
+   length [mm] min/10%/median/90%/max: [35. 35. 40. 50. 55.]
+pedicle, any height: failed 2 of 174 (1.1%)
+
+ANGLE ERROR (limit 48 px), one shifted training view per angle
+pelvic, 0 deg: 167 views, along beam 0 (0%), both points visible 54%, one 46%, none 0%
+pelvic, 30 deg: 167 views, along beam 0 (0%), both points visible 69%, one 31%, none 0%
+pelvic, 60 deg: 167 views, along beam 7 (4%), both points visible 92%, one 8%, none 0%
+pelvic, 90 deg: 167 views, along beam 45 (27%), both points visible 100%, one 0%, none 0%
+pelvic, all angles: 668 views, along beam 52 (8%), both points visible 79%, one 21%, none 0%
+pedicle, 0 deg: 144 views, along beam 37 (26%), both points visible 91%, one 9%, none 0%
+pedicle, 30 deg: 144 views, along beam 40 (28%), both points visible 98%, one 1%, none 1%
+pedicle, 60 deg: 144 views, along beam 0 (0%), both points visible 98%, one 2%, none 0%
+pedicle, 90 deg: 144 views, along beam 0 (0%), both points visible 94%, one 6%, none 0%
+pedicle, all angles: 576 views, along beam 77 (13%), both points visible 95%, one 4%, none 0%

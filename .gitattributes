@@ -1,0 +1,3 @@
+# Keep every file byte for byte: the SHA-256 checksums of the locked labels and the
+# frozen code (annotations/*.lock, real_test_*.json) depend on the line endings.
+* -text

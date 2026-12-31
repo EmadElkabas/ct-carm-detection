@@ -1,0 +1,36 @@
+Review of the metal labels, 14 patients (from annotations/real_objects.json)
+
+Patient  Plates Pins/rods Staples Other Extra screws  Status  Unsure about
+------------------------------------------------------------------------------------------------------------------------------------------------------
+0000          0         3      10     0            2  DONE    nothing (labelled by the author)
+0001          1         0      14     0            7  open    exact tip of 7 (about 1 mm; it touches 5); two touching plates count as one piece
+0002          0         1       2     1            0  open    "other" is a washer
+0003          2         0       1     9           15  open    wires/coils and 2 specks behind the body are unclear; head of 14 may be 1-2 mm off; 11 is slightly bent, line up to about 2 mm off-centre
+0004          1         0       1     0            6  open    nothing
+0005          2         0       0     0           10  open    heads may be 1-2 mm off
+0006          3         0       1     0           21  open    21 lies beside the plate and crosses 20; 15, 16 and 20 are short
+0007          2         0       4     2           12  open    "other" = the free hollow screws 1 and 2; 5, 6, 11 and 12 are very short
+0008          0         0       0     2            0  open    "other" = probably washers
+0009          0         1       0     0            0  open    nothing
+0010          0         0       0     4            0  open    "other" looks like bone cement
+0011          0        12       0     3            0  open    "other" = 3 faint pieces near the external fixator
+0012          2         1       0     3            7  open    "other" = a washer, the end of extra screw 5, and a thin piece outside the body
+0013          0        18       0     0            0  open    small specks at the clamps are counted as pin/rod
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Total        13        36      33    24           80          
+
+Status: "open" = prepared, but not yet confirmed by the author with DONE. The file is not locked.
+Many small staples are too dim in the CT to be listed, so the staple numbers are too low.
+
+Does the white dot mean head?
+  Yes. White dot = head, x = tip.
+
+Were the two extra screws in 0000 swapped?
+  No. They did not need it, so 0000 is unchanged. The saved heads are already at the lower, outer end
+  and the tips at the upper, inner end in the femoral head. Position in mm (right, front, up):
+    Screw 1: head (-122, -44, -105), tip (-68, 14, -32)
+    Screw 2: head (-122, -49, -92), tip (-71, 5, -23)
+
+What was changed in 0001?
+  Only the tip of extra screw 7. It was moved back 2 mm because its line ran into screw 5.
+  Screws 5, 6 and 7 are three separate screws in the CT.

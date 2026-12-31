@@ -1,0 +1,10 @@
+SECONDARY RESULT 1: recall on free extra screws. processed + contrast, mean of the seeds.
+ patient screw views        raw  processed        max    average
+    0003     8    10       0.13       0.43       0.27       0.17
+    0003     9     8       0.00       0.04       0.00       0.00
+    0003    10    10       0.00       0.00       0.40       0.00
+    0003    11     9       0.00       0.00       0.15       0.00
+    0006    21     6       0.06       0.06       0.06       0.00
+    0007     1     5       0.00       0.00       0.20       0.00
+    0007     2    10       0.00       0.00       0.00       0.00
+     all          58       0.03       0.09       0.16       0.03

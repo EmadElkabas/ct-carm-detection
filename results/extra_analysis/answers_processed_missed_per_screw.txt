@@ -1,0 +1,46 @@
+Q1
+baseline raw ['0.55±0.06', '0.41±0.04', '0.18±0.04', '0.25±0.04']
+baseline processed ['0.92±0.02', '0.59±0.03', '1.08±0.20', '2.05±0.31']
+baseline max ['0.91±0.02', '0.42±0.04', '5.27±1.04', '9.44±2.41']
+baseline average ['0.61±0.03', '0.44±0.03', '0.22±0.05', '0.31±0.05']
+baseline mean of 4 ['0.75±0.03', '0.46±0.03', '1.69±0.31', '3.01±0.68']
+contrast raw ['0.84±0.01', '0.64±0.02', '0.31±0.14', '0.73±0.01']
+contrast processed ['0.89±0.00', '0.63±0.02', '0.52±0.04', '1.40±0.06']
+contrast max ['0.84±0.04', '0.53±0.01', '1.62±0.10', '2.63±0.45']
+contrast average ['0.85±0.01', '0.63±0.02', '0.32±0.12', '0.82±0.06']
+contrast mean of 4 ['0.86±0.01', '0.61±0.01', '0.69±0.10', '1.39±0.12']
+Q2
+all: 1296 examples, missed 178 = 13.7%
+used in picture: 1116 examples, missed 112 = 10.0%
+left out: 180 examples, missed 66 = 36.7%
+6 main: 864 examples, missed 125 = 14.5%
+6 main used: 732 examples, missed 81 = 11.1%
+6 main left out: 132 examples, missed 44 = 33.3%
+0002/0009: 432 examples, missed 53 = 12.3%
+0002/0009 used: 384 examples, missed 31 = 8.1%
+0002/0009 left out: 48 examples, missed 22 = 45.8%
+point hidden: 60 examples, missed 1 = 1.7%
+visible but short: 120 examples, missed 65 = 54.2%
+raw all: 324 examples, missed 48 = 14.8%
+raw main: 216 examples, missed 34 = 15.7%
+raw used: 279 examples, missed 33 = 11.8%
+processed all: 324 examples, missed 34 = 10.5%
+processed main: 216 examples, missed 24 = 11.1%
+processed used: 279 examples, missed 15 = 5.4%
+max all: 324 examples, missed 49 = 15.1%
+max main: 216 examples, missed 34 = 15.7%
+max used: 279 examples, missed 35 = 12.5%
+average all: 324 examples, missed 47 = 14.5%
+average main: 216 examples, missed 33 = 15.3%
+average used: 279 examples, missed 29 = 10.4%
+left-out views [('0000', 1, 67.5, 'short'), ('0002', 1, -82.5, 'short'), ('0002', 1, 22.5, 'hidden'), ('0004', 1, -82.5, 'short'), ('0004', 1, -37.5, 'hidden'), ('0004', 1, -7.5, 'hidden'), ('0004', 1, 82.5, 'short'), ('0008', 1, -22.5, 'hidden'), ('0008', 1, -7.5, 'hidden'), ('0008', 1, 82.5, 'short'), ('0008', 2, -82.5, 'short'), ('0008', 2, 82.5, 'short'), ('0009', 1, 82.5, 'short'), ('0009', 2, 82.5, 'short'), ('0012', 1, -82.5, 'short')]
+Q3
+0000 1 views 12 {'raw': ([11, 11, 11], 0.92), 'processed': ([11, 11, 11], 0.92), 'max': ([11, 11, 11], 0.92), 'average': ([11, 11, 11], 0.92)} missed on processed at {'0': [67.5], '1': [67.5], '2': [67.5]}
+0001 1 views 12 {'raw': ([12, 12, 12], 1.0), 'processed': ([12, 12, 12], 1.0), 'max': ([12, 12, 12], 1.0), 'average': ([12, 12, 12], 1.0)} missed on processed at {'0': [], '1': [], '2': []}
+0002 1 views 12 {'raw': ([8, 10, 9], 0.75), 'processed': ([9, 12, 11], 0.89), 'max': ([12, 12, 12], 1.0), 'average': ([8, 10, 9], 0.75)} missed on processed at {'0': [-82.5, 67.5, 82.5], '1': [], '2': [67.5]}
+0004 1 views 12 {'raw': ([10, 10, 10], 0.83), 'processed': ([10, 10, 10], 0.83), 'max': ([11, 11, 12], 0.94), 'average': ([10, 9, 10], 0.81)} missed on processed at {'0': [-82.5, 82.5], '1': [-82.5, 82.5], '2': [-82.5, 82.5]}
+0008 1 views 12 {'raw': ([12, 12, 12], 1.0), 'processed': ([12, 12, 12], 1.0), 'max': ([11, 12, 12], 0.97), 'average': ([12, 12, 12], 1.0)} missed on processed at {'0': [], '1': [], '2': []}
+0008 2 views 12 {'raw': ([12, 12, 12], 1.0), 'processed': ([12, 12, 12], 1.0), 'max': ([12, 12, 11], 0.97), 'average': ([12, 12, 12], 1.0)} missed on processed at {'0': [], '1': [], '2': []}
+0009 1 views 12 {'raw': ([11, 9, 12], 0.89), 'processed': ([11, 11, 11], 0.92), 'max': ([9, 9, 10], 0.78), 'average': ([11, 12, 11], 0.94)} missed on processed at {'0': [82.5], '1': [82.5], '2': [82.5]}
+0009 2 views 12 {'raw': ([11, 12, 12], 0.97), 'processed': ([11, 11, 11], 0.92), 'max': ([9, 10, 10], 0.81), 'average': ([11, 11, 11], 0.92)} missed on processed at {'0': [82.5], '1': [82.5], '2': [82.5]}
+0012 1 views 12 {'raw': ([4, 4, 3], 0.31), 'processed': ([7, 7, 7], 0.58), 'max': ([1, 2, 6], 0.25), 'average': ([4, 4, 5], 0.36)} missed on processed at {'0': [-82.5, -52.5, -22.5, -7.5, 82.5], '1': [-82.5, -67.5, -52.5, -7.5, 7.5], '2': [-82.5, -67.5, -52.5, -22.5, -7.5]}

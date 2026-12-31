@@ -1,0 +1,257 @@
+trained on,method,seed,tested on,group,images,screws,recall,head error median [mm],head error 90% [mm],tip error median [mm],tip error 90% [mm],angle targets,angle error median [deg],angle error 90% [deg],angle below 5 deg,both points at one end,head/tip swapped,mAP50,mAP50-95,false detections,false: on a marked screw,false: plate,false: pin/rod,false: staple,false: other,false: no metal
+raw,maskrcnn,0,raw,0000,12,12,1.0,,,,,11,0.294,1.0209,1.0,0.0,,0.9436,0.72,53,0,0,47,0,0,6
+raw,maskrcnn,0,raw,0001,12,12,1.0,,,,,12,0.7088,1.6518,1.0,0.0,,0.9873,0.7929,37,0,37,0,0,0,0
+raw,maskrcnn,0,raw,0002,12,12,1.0,,,,,10,0.2554,0.5545,1.0,0.0,,0.9777,0.7083,29,0,0,29,0,0,0
+raw,maskrcnn,0,raw,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,55,0,47,0,0,8,0
+raw,maskrcnn,0,raw,0004,12,12,1.0,,,,,8,0.4362,0.9151,1.0,0.0,,0.9308,0.7258,17,0,17,0,0,0,0
+raw,maskrcnn,0,raw,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,53,0,53,0,0,0,0
+raw,maskrcnn,0,raw,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,56,0,56,0,0,0,0
+raw,maskrcnn,0,raw,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,55,0,54,0,0,0,1
+raw,maskrcnn,0,raw,0008,12,24,1.0,,,,,19,0.3874,0.8666,1.0,0.0,,1.0,0.7428,5,3,0,0,0,0,2
+raw,maskrcnn,0,raw,0009,12,24,0.9583,,,,,22,0.3118,0.9149,1.0,0.0,,0.8397,0.5802,38,3,0,34,0,0,1
+raw,maskrcnn,0,raw,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,10,0,0,0,0,10,0
+raw,maskrcnn,0,raw,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,130,0,0,108,0,1,21
+raw,maskrcnn,0,raw,0012,12,12,0.9167,,,,,11,0.3207,2.4354,0.9091,0.0,,0.6094,0.1938,64,10,25,28,0,0,1
+raw,maskrcnn,0,raw,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,77,0,0,61,0,0,16
+raw,maskrcnn,0,raw,"with screws, without 0002/0009",60,72,0.9861,,,,,61,0.4446,1.4548,0.9836,0.0,,0.9143,0.6243,176,13,79,75,0,0,9
+raw,maskrcnn,0,raw,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,436,0,210,169,0,19,38
+raw,maskrcnn,0,processed,0000,12,12,1.0,,,,,11,0.3441,0.7355,1.0,0.0,,0.7508,0.5406,128,3,0,65,0,0,60
+raw,maskrcnn,0,processed,0001,12,12,1.0,,,,,12,0.704,1.5113,1.0,0.0,,0.9822,0.7747,67,1,42,0,0,0,24
+raw,maskrcnn,0,processed,0002,12,12,1.0,,,,,10,0.3317,0.4509,1.0,0.0,,0.6616,0.454,77,1,0,36,0,0,40
+raw,maskrcnn,0,processed,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,147,0,77,0,0,27,43
+raw,maskrcnn,0,processed,0004,12,12,0.9167,,,,,8,0.5899,1.135,1.0,0.0,,0.7873,0.6031,86,2,43,0,0,0,41
+raw,maskrcnn,0,processed,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,156,0,75,0,0,0,81
+raw,maskrcnn,0,processed,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,162,0,139,0,0,0,23
+raw,maskrcnn,0,processed,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,162,0,115,0,0,7,40
+raw,maskrcnn,0,processed,0008,12,24,1.0,,,,,19,0.2644,0.7182,0.9474,0.0,,1.0,0.6799,13,4,0,0,0,0,9
+raw,maskrcnn,0,processed,0009,12,24,0.9167,,,,,22,0.424,0.7317,1.0,0.0,,0.5824,0.4482,114,6,0,35,0,0,73
+raw,maskrcnn,0,processed,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,47,0,0,0,0,30,17
+raw,maskrcnn,0,processed,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,188,0,0,89,0,0,99
+raw,maskrcnn,0,processed,0012,12,12,0.9167,,,,,11,0.5542,1.4114,0.9091,0.0,,0.3919,0.1534,183,13,75,40,0,0,55
+raw,maskrcnn,0,processed,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,159,0,0,101,0,0,58
+raw,maskrcnn,0,processed,"with screws, without 0002/0009",60,72,0.9722,,,,,61,0.4286,1.4114,0.9672,0.0,,0.8104,0.5576,477,23,160,105,0,0,189
+raw,maskrcnn,0,processed,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,1021,0,406,190,0,64,361
+raw,maskrcnn,0,max,0000,12,12,1.0,,,,,11,0.3998,1.6028,1.0,0.0,,0.8986,0.7212,206,3,0,122,32,0,49
+raw,maskrcnn,0,max,0001,12,12,1.0,,,,,12,0.283,1.1342,1.0,0.0,,1.0,0.8549,163,1,62,0,14,0,86
+raw,maskrcnn,0,max,0002,12,12,1.0,,,,,10,0.235,0.4088,1.0,0.0,,0.7266,0.4907,120,10,0,55,2,1,52
+raw,maskrcnn,0,max,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,325,0,145,0,0,81,99
+raw,maskrcnn,0,max,0004,12,12,1.0,,,,,8,0.1679,0.5608,1.0,0.0,,0.8331,0.6925,133,3,65,0,0,0,65
+raw,maskrcnn,0,max,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,167,0,89,0,0,0,78
+raw,maskrcnn,0,max,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,315,0,230,0,0,0,85
+raw,maskrcnn,0,max,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,305,0,196,0,0,9,100
+raw,maskrcnn,0,max,0008,12,24,0.9583,,,,,19,0.5013,1.5406,1.0,0.0,,0.9106,0.6152,50,24,0,0,0,0,26
+raw,maskrcnn,0,max,0009,12,24,1.0,,,,,22,0.2598,1.9579,0.9545,0.0,,0.5216,0.308,122,32,0,64,0,0,26
+raw,maskrcnn,0,max,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,62,0,0,0,0,35,27
+raw,maskrcnn,0,max,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,295,0,0,224,0,1,70
+raw,maskrcnn,0,max,0012,12,12,0.6667,,,,,11,0.5462,13.0439,0.4545,0.0,,0.143,0.0501,341,29,150,66,0,2,94
+raw,maskrcnn,0,max,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,207,0,0,164,0,0,43
+raw,maskrcnn,0,max,"with screws, without 0002/0009",60,72,0.9306,,,,,61,0.3998,1.6285,0.9016,0.0,,0.7718,0.5737,893,60,277,188,46,2,320
+raw,maskrcnn,0,max,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,1676,0,660,388,0,126,502
+raw,maskrcnn,0,average,0000,12,12,1.0,,,,,11,0.3856,1.118,1.0,0.0,,0.9447,0.7117,59,0,0,52,0,0,7
+raw,maskrcnn,0,average,0001,12,12,1.0,,,,,12,0.7021,1.9036,1.0,0.0,,0.9931,0.7905,48,0,46,0,0,0,2
+raw,maskrcnn,0,average,0002,12,12,1.0,,,,,10,0.2475,0.4659,1.0,0.0,,0.9711,0.685,27,0,0,27,0,0,0
+raw,maskrcnn,0,average,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,46,0,39,0,0,6,1
+raw,maskrcnn,0,average,0004,12,12,1.0,,,,,8,0.5245,0.8717,1.0,0.0,,0.9505,0.7343,17,0,14,0,0,0,3
+raw,maskrcnn,0,average,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,48,0,48,0,0,0,0
+raw,maskrcnn,0,average,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,49,0,48,0,0,0,1
+raw,maskrcnn,0,average,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,65,0,64,0,0,0,1
+raw,maskrcnn,0,average,0008,12,24,1.0,,,,,19,0.3883,1.0832,1.0,0.0,,1.0,0.7233,4,3,0,0,0,0,1
+raw,maskrcnn,0,average,0009,12,24,1.0,,,,,22,0.3792,0.8624,1.0,0.0,,0.7617,0.5321,42,3,0,35,0,0,4
+raw,maskrcnn,0,average,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,15,0,0,0,0,14,1
+raw,maskrcnn,0,average,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,134,0,0,110,0,0,24
+raw,maskrcnn,0,average,0012,12,12,0.8333,,,,,11,0.2162,4.7788,0.8182,0.0,,0.59,0.2214,67,13,26,27,0,0,1
+raw,maskrcnn,0,average,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,88,0,0,67,0,0,21
+raw,maskrcnn,0,average,"with screws, without 0002/0009",60,72,0.9722,,,,,61,0.3956,1.2308,0.9672,0.0,,0.9041,0.6214,195,16,86,79,0,0,14
+raw,maskrcnn,0,average,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,445,0,199,177,0,20,49
+processed,maskrcnn,0,raw,0000,12,12,0.5,,,,,11,0.3438,0.4131,0.5455,0.0,,0.4455,0.3003,7,0,0,7,0,0,0
+processed,maskrcnn,0,raw,0001,12,12,0.8333,,,,,12,0.4969,0.9801,0.8333,0.0,,0.9396,0.7559,5,0,5,0,0,0,0
+processed,maskrcnn,0,raw,0002,12,12,0.5833,,,,,10,0.3321,0.4111,0.5,0.0,,0.6629,0.4812,7,0,0,7,0,0,0
+processed,maskrcnn,0,raw,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,3,0,3,0,0,0,0
+processed,maskrcnn,0,raw,0004,12,12,0.4167,,,,,8,0.404,0.6112,0.625,0.0,,0.8433,0.5733,0,0,0,0,0,0,0
+processed,maskrcnn,0,raw,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,5,0,5,0,0,0,0
+processed,maskrcnn,0,raw,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,6,0,6,0,0,0,0
+processed,maskrcnn,0,raw,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,6,0,6,0,0,0,0
+processed,maskrcnn,0,raw,0008,12,24,0.8333,,,,,19,0.2932,0.7455,0.8947,0.0,,0.9502,0.6837,0,0,0,0,0,0,0
+processed,maskrcnn,0,raw,0009,12,24,0.875,,,,,22,0.4741,1.3665,0.8636,0.0,,0.8245,0.4087,4,0,0,4,0,0,0
+processed,maskrcnn,0,raw,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+processed,maskrcnn,0,raw,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,59,0,0,51,0,0,8
+processed,maskrcnn,0,raw,0012,12,12,0.4167,,,,,11,0.06,0.1308,0.3636,0.0,,0.2936,0.0927,13,1,2,10,0,0,0
+processed,maskrcnn,0,raw,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,36,0,0,36,0,0,0
+processed,maskrcnn,0,raw,"with screws, without 0002/0009",60,72,0.6389,,,,,61,0.3723,0.7206,0.6885,0.0,,0.7112,0.4708,25,1,7,17,0,0,0
+processed,maskrcnn,0,raw,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,115,0,20,87,0,0,8
+processed,maskrcnn,0,processed,0000,12,12,1.0,,,,,11,0.3147,1.0436,1.0,0.0,,0.9327,0.7002,49,0,0,43,0,0,6
+processed,maskrcnn,0,processed,0001,12,12,1.0,,,,,12,0.7449,1.4602,1.0,0.0,,0.9931,0.7992,37,0,37,0,0,0,0
+processed,maskrcnn,0,processed,0002,12,12,1.0,,,,,10,0.1997,0.3164,1.0,0.0,,0.8797,0.6322,32,0,0,32,0,0,0
+processed,maskrcnn,0,processed,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,47,0,43,0,0,4,0
+processed,maskrcnn,0,processed,0004,12,12,1.0,,,,,8,0.4667,1.0889,1.0,0.0,,0.9399,0.7098,20,0,20,0,0,0,0
+processed,maskrcnn,0,processed,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,61,0,61,0,0,0,0
+processed,maskrcnn,0,processed,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,74,0,74,0,0,0,0
+processed,maskrcnn,0,processed,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,56,0,56,0,0,0,0
+processed,maskrcnn,0,processed,0008,12,24,1.0,,,,,19,0.3271,0.7817,1.0,0.0,,1.0,0.6988,1,1,0,0,0,0,0
+processed,maskrcnn,0,processed,0009,12,24,0.9583,,,,,22,0.3826,0.8663,1.0,0.0,,0.7885,0.5495,40,2,0,38,0,0,0
+processed,maskrcnn,0,processed,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,7,0,0,0,0,7,0
+processed,maskrcnn,0,processed,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,121,0,0,100,0,0,21
+processed,maskrcnn,0,processed,0012,12,12,1.0,,,,,11,0.2459,1.1413,1.0,0.0,,0.5494,0.1633,76,8,36,31,0,0,1
+processed,maskrcnn,0,processed,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,78,0,0,60,0,0,18
+processed,maskrcnn,0,processed,"with screws, without 0002/0009",60,72,1.0,,,,,61,0.413,1.1413,1.0,0.0,,0.9089,0.5994,183,9,93,74,0,0,7
+processed,maskrcnn,0,processed,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,444,0,234,160,0,11,39
+processed,maskrcnn,0,max,0000,12,12,0.9167,,,,,11,0.3357,1.0347,1.0,0.0,,0.9015,0.7214,137,4,0,107,21,0,5
+processed,maskrcnn,0,max,0001,12,12,1.0,,,,,12,0.3897,1.0489,1.0,0.0,,1.0,0.8728,114,1,72,0,12,0,29
+processed,maskrcnn,0,max,0002,12,12,1.0,,,,,10,0.0893,0.3123,1.0,0.0,,0.9286,0.6884,81,9,0,56,2,0,14
+processed,maskrcnn,0,max,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,297,0,194,0,0,75,28
+processed,maskrcnn,0,max,0004,12,12,1.0,,,,,8,0.1605,0.4173,1.0,0.0,,0.862,0.6741,69,3,59,0,1,0,6
+processed,maskrcnn,0,max,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,108,0,104,0,0,0,4
+processed,maskrcnn,0,max,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,298,0,259,0,0,0,39
+processed,maskrcnn,0,max,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,228,0,194,0,0,5,29
+processed,maskrcnn,0,max,0008,12,24,0.9167,,,,,19,0.3322,0.7047,0.9474,0.0,,0.9391,0.6502,20,19,0,0,0,0,1
+processed,maskrcnn,0,max,0009,12,24,0.9583,,,,,22,0.2622,0.8494,0.9091,0.0,,0.6573,0.4301,81,30,0,51,0,0,0
+processed,maskrcnn,0,max,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,41,0,0,0,0,40,1
+processed,maskrcnn,0,max,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,221,0,0,202,0,0,19
+processed,maskrcnn,0,max,0012,12,12,0.8333,,,,,11,0.5897,8.7846,0.5455,0.0,,0.3112,0.1556,266,25,156,63,0,2,20
+processed,maskrcnn,0,max,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,134,0,0,131,0,0,3
+processed,maskrcnn,0,max,"with screws, without 0002/0009",60,72,0.9306,,,,,61,0.3527,1.2372,0.9016,0.0,,0.8088,0.6053,606,52,287,170,34,2,61
+processed,maskrcnn,0,max,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,1327,0,751,333,0,120,123
+processed,maskrcnn,0,average,0000,12,12,0.5833,,,,,11,0.2741,0.7567,0.6364,0.0,,0.4308,0.3005,11,0,0,11,0,0,0
+processed,maskrcnn,0,average,0001,12,12,1.0,,,,,12,0.6236,1.706,1.0,0.0,,0.9395,0.7481,10,0,10,0,0,0,0
+processed,maskrcnn,0,average,0002,12,12,0.5,,,,,10,0.2943,0.5521,0.4,0.0,,0.6299,0.4327,4,0,0,4,0,0,0
+processed,maskrcnn,0,average,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,3,0,3,0,0,0,0
+processed,maskrcnn,0,average,0004,12,12,0.25,,,,,8,0.4026,0.7463,0.375,0.0,,0.8762,0.611,0,0,0,0,0,0,0
+processed,maskrcnn,0,average,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,4,0,4,0,0,0,0
+processed,maskrcnn,0,average,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,4,0,4,0,0,0,0
+processed,maskrcnn,0,average,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,16,0,16,0,0,0,0
+processed,maskrcnn,0,average,0008,12,24,0.9583,,,,,19,0.3099,0.8443,1.0,0.0,,0.988,0.7098,2,2,0,0,0,0,0
+processed,maskrcnn,0,average,0009,12,24,1.0,,,,,22,0.2717,1.1475,1.0,0.0,,0.7125,0.4345,31,1,0,30,0,0,0
+processed,maskrcnn,0,average,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+processed,maskrcnn,0,average,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,73,0,0,64,0,0,9
+processed,maskrcnn,0,average,0012,12,12,0.5,,,,,11,0.0521,0.6587,0.4545,0.0,,0.289,0.0835,14,2,2,10,0,0,0
+processed,maskrcnn,0,average,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,39,0,0,39,0,0,0
+processed,maskrcnn,0,average,"with screws, without 0002/0009",60,72,0.7083,,,,,61,0.4071,1.1401,0.7541,0.0,,0.7161,0.4743,37,4,12,21,0,0,0
+processed,maskrcnn,0,average,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,139,0,27,103,0,0,9
+max,maskrcnn,0,raw,0000,12,12,0.0,,,,,11,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0001,12,12,0.0,,,,,12,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0002,12,12,0.0,,,,,10,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0004,12,12,0.0,,,,,8,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0008,12,24,0.0,,,,,19,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0009,12,24,0.0,,,,,22,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0012,12,12,0.0,,,,,11,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,"with screws, without 0002/0009",60,72,0.0,,,,,61,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,raw,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0000,12,12,0.0,,,,,11,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0001,12,12,0.0,,,,,12,nan,nan,0.0,nan,,0.1683,0.1099,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0002,12,12,0.0,,,,,10,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0004,12,12,0.0,,,,,8,nan,nan,0.0,nan,,0.0891,0.0446,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0008,12,24,0.0,,,,,19,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0009,12,24,0.0,,,,,22,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,1,0,0,1,0,0,0
+max,maskrcnn,0,processed,0012,12,12,0.0,,,,,11,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,2,0,0,2,0,0,0
+max,maskrcnn,0,processed,"with screws, without 0002/0009",60,72,0.0,,,,,61,nan,nan,0.0,nan,,0.0495,0.0277,0,0,0,0,0,0,0
+max,maskrcnn,0,processed,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,3,0,0,3,0,0,0
+max,maskrcnn,0,max,0000,12,12,0.9167,,,,,11,0.3714,1.0568,1.0,0.0,,0.9172,0.7899,55,0,0,55,0,0,0
+max,maskrcnn,0,max,0001,12,12,1.0,,,,,12,0.3788,1.5616,1.0,0.0,,0.9871,0.792,28,0,28,0,0,0,0
+max,maskrcnn,0,max,0002,12,12,0.9167,,,,,10,0.1833,0.3791,1.0,0.0,,0.522,0.3244,24,0,0,24,0,0,0
+max,maskrcnn,0,max,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,75,0,58,0,0,17,0
+max,maskrcnn,0,max,0004,12,12,0.9167,,,,,8,0.1407,0.3843,1.0,0.0,,0.8094,0.6913,20,1,19,0,0,0,0
+max,maskrcnn,0,max,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,69,0,69,0,0,0,0
+max,maskrcnn,0,max,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,115,0,115,0,0,0,0
+max,maskrcnn,0,max,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,76,0,76,0,0,0,0
+max,maskrcnn,0,max,0008,12,24,0.9583,,,,,19,0.2792,0.7447,0.9474,0.0,,0.9776,0.5995,5,5,0,0,0,0,0
+max,maskrcnn,0,max,0009,12,24,0.3333,,,,,22,0.5487,2.3841,0.3636,0.0,,0.1521,0.0561,43,13,0,30,0,0,0
+max,maskrcnn,0,max,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,11,0,0,0,0,11,0
+max,maskrcnn,0,max,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,121,0,0,121,0,0,0
+max,maskrcnn,0,max,0012,12,12,0.6667,,,,,11,1.1448,10.4516,0.3636,0.1429,,0.082,0.019,83,12,47,24,0,0,0
+max,maskrcnn,0,max,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,79,0,0,79,0,0,0
+max,maskrcnn,0,max,"with screws, without 0002/0009",60,72,0.9028,,,,,61,0.3286,1.4382,0.8689,0.0179,,0.7682,0.5607,191,18,94,79,0,0,0
+max,maskrcnn,0,max,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,546,0,318,200,0,28,0
+max,maskrcnn,0,average,0000,12,12,0.0,,,,,11,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0001,12,12,0.0,,,,,12,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0002,12,12,0.0,,,,,10,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0004,12,12,0.0,,,,,8,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0008,12,24,0.0,,,,,19,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0009,12,24,0.0833,,,,,22,1.3875,1.9608,0.0909,0.0,,0.0781,0.0562,2,1,0,1,0,0,0
+max,maskrcnn,0,average,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0012,12,12,0.0,,,,,11,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,average,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+max,maskrcnn,0,average,"with screws, without 0002/0009",60,72,0.0,,,,,61,nan,nan,0.0,nan,,0.0,0.0,0,0,0,0,0,0,0
+max,maskrcnn,0,average,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,0,0,0,0,0,0,0
+average,maskrcnn,0,raw,0000,12,12,1.0,,,,,11,0.3241,1.1291,1.0,0.0,,0.9711,0.729,47,0,0,43,0,0,4
+average,maskrcnn,0,raw,0001,12,12,1.0,,,,,12,0.6757,1.443,1.0,0.0,,0.9931,0.7912,34,0,34,0,0,0,0
+average,maskrcnn,0,raw,0002,12,12,1.0,,,,,10,0.1973,0.5067,1.0,0.0,,0.981,0.7205,28,0,0,28,0,0,0
+average,maskrcnn,0,raw,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,41,0,32,0,0,9,0
+average,maskrcnn,0,raw,0004,12,12,1.0,,,,,8,0.4444,0.9569,1.0,0.0,,0.9777,0.7327,13,1,12,0,0,0,0
+average,maskrcnn,0,raw,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,45,0,45,0,0,0,0
+average,maskrcnn,0,raw,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,42,0,42,0,0,0,0
+average,maskrcnn,0,raw,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,44,0,44,0,0,0,0
+average,maskrcnn,0,raw,0008,12,24,1.0,,,,,19,0.3093,1.0883,1.0,0.0,,1.0,0.721,2,1,0,0,0,0,1
+average,maskrcnn,0,raw,0009,12,24,0.9167,,,,,22,0.2909,0.9249,1.0,0.0,,0.888,0.6409,39,6,0,31,0,0,2
+average,maskrcnn,0,raw,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,4,0,0,0,0,4,0
+average,maskrcnn,0,raw,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,132,0,0,108,0,0,24
+average,maskrcnn,0,raw,0012,12,12,0.9167,,,,,11,0.2165,1.8753,1.0,0.0,,0.539,0.1986,66,9,33,24,0,0,0
+average,maskrcnn,0,raw,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,66,0,0,52,0,0,14
+average,maskrcnn,0,raw,"with screws, without 0002/0009",60,72,0.9861,,,,,61,0.3847,1.4636,1.0,0.0,,0.9213,0.6309,162,11,79,67,0,0,5
+average,maskrcnn,0,raw,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,374,0,163,160,0,13,38
+average,maskrcnn,0,processed,0000,12,12,1.0,,,,,11,0.4564,1.2691,1.0,0.0,,0.8384,0.6329,95,2,0,58,0,0,35
+average,maskrcnn,0,processed,0001,12,12,1.0,,,,,12,0.7567,1.7234,1.0,0.0,,0.9581,0.7586,46,0,36,0,0,0,10
+average,maskrcnn,0,processed,0002,12,12,1.0,,,,,10,0.3325,0.6065,1.0,0.0,,0.7709,0.5679,54,2,0,35,0,0,17
+average,maskrcnn,0,processed,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,103,0,71,0,0,13,19
+average,maskrcnn,0,processed,0004,12,12,0.9167,,,,,8,0.5936,1.2039,1.0,0.0,,0.8222,0.6305,49,2,37,0,0,0,10
+average,maskrcnn,0,processed,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,89,0,53,0,0,0,36
+average,maskrcnn,0,processed,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,123,0,111,0,0,0,12
+average,maskrcnn,0,processed,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,100,0,83,0,0,6,11
+average,maskrcnn,0,processed,0008,12,24,1.0,,,,,19,0.1959,0.8435,0.9474,0.0,,1.0,0.7012,4,2,0,0,0,0,2
+average,maskrcnn,0,processed,0009,12,24,0.9167,,,,,22,0.3933,0.7741,1.0,0.0,,0.5791,0.4358,81,7,0,36,0,0,38
+average,maskrcnn,0,processed,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,28,0,0,0,0,21,7
+average,maskrcnn,0,processed,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,161,0,0,92,0,0,69
+average,maskrcnn,0,processed,0012,12,12,0.9167,,,,,11,0.2603,1.1458,1.0,0.0,,0.3313,0.1197,138,13,62,34,0,0,29
+average,maskrcnn,0,processed,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,127,0,0,88,0,0,39
+average,maskrcnn,0,processed,"with screws, without 0002/0009",60,72,0.9722,,,,,61,0.3683,1.4421,0.9836,0.0,,0.8243,0.5789,332,19,135,92,0,0,86
+average,maskrcnn,0,processed,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,731,0,318,180,0,40,193
+average,maskrcnn,0,max,0000,12,12,0.9167,,,,,11,0.3932,1.5523,1.0,0.0,,0.9155,0.7604,158,5,0,91,30,0,32
+average,maskrcnn,0,max,0001,12,12,1.0,,,,,12,0.3439,1.2976,1.0,0.0,,1.0,0.8469,134,1,57,0,14,0,62
+average,maskrcnn,0,max,0002,12,12,1.0,,,,,10,0.2237,0.4382,1.0,0.0,,0.7919,0.5262,98,10,0,51,1,1,35
+average,maskrcnn,0,max,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,257,0,153,0,0,49,55
+average,maskrcnn,0,max,0004,12,12,1.0,,,,,8,0.0996,0.4493,1.0,0.0,,0.8773,0.7345,84,2,52,0,1,0,29
+average,maskrcnn,0,max,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,145,0,91,0,0,0,54
+average,maskrcnn,0,max,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,300,0,236,0,0,0,64
+average,maskrcnn,0,max,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,256,0,166,0,0,16,74
+average,maskrcnn,0,max,0008,12,24,0.9583,,,,,19,0.3319,1.1343,0.9474,0.0,,0.9147,0.6731,35,18,0,0,0,0,17
+average,maskrcnn,0,max,0009,12,24,1.0,,,,,22,0.2921,0.9455,1.0,0.0,,0.5333,0.3412,111,32,0,50,0,0,29
+average,maskrcnn,0,max,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,45,0,0,0,0,28,17
+average,maskrcnn,0,max,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,241,0,0,190,0,1,50
+average,maskrcnn,0,max,0012,12,12,0.75,,,,,11,0.8342,12.5706,0.5455,0.0,,0.1508,0.0413,281,20,125,70,0,2,64
+average,maskrcnn,0,max,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,175,0,0,141,0,0,34
+average,maskrcnn,0,max,"with screws, without 0002/0009",60,72,0.9306,,,,,61,0.371,1.6027,0.9016,0.0,,0.7942,0.6072,692,46,234,161,45,2,204
+average,maskrcnn,0,max,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,1419,0,646,331,0,94,348
+average,maskrcnn,0,average,0000,12,12,1.0,,,,,11,0.4098,1.1426,1.0,0.0,,0.9646,0.7389,52,0,0,48,0,0,4
+average,maskrcnn,0,average,0001,12,12,1.0,,,,,12,0.722,1.8387,1.0,0.0,,0.9931,0.791,36,0,34,0,0,0,2
+average,maskrcnn,0,average,0002,12,12,1.0,,,,,10,0.2594,0.3782,1.0,0.0,,0.9931,0.7187,29,0,0,29,0,0,0
+average,maskrcnn,0,average,0003,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,42,0,33,0,0,8,1
+average,maskrcnn,0,average,0004,12,12,1.0,,,,,8,0.5275,1.0149,1.0,0.0,,0.9711,0.7281,10,1,9,0,0,0,0
+average,maskrcnn,0,average,0005,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,41,0,41,0,0,0,0
+average,maskrcnn,0,average,0006,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,39,0,39,0,0,0,0
+average,maskrcnn,0,average,0007,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,57,0,56,0,0,0,1
+average,maskrcnn,0,average,0008,12,24,1.0,,,,,19,0.3262,1.2445,1.0,0.0,,1.0,0.7083,2,1,0,0,0,0,1
+average,maskrcnn,0,average,0009,12,24,0.9583,,,,,22,0.3464,0.9384,1.0,0.0,,0.7813,0.5625,45,3,0,37,0,0,5
+average,maskrcnn,0,average,0010,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,8,0,0,0,0,8,0
+average,maskrcnn,0,average,0011,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,136,0,0,111,0,0,25
+average,maskrcnn,0,average,0012,12,12,0.9167,,,,,11,0.205,1.9023,1.0,0.0,,0.555,0.2056,61,9,27,25,0,0,0
+average,maskrcnn,0,average,0013,12,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,75,0,0,60,0,0,15
+average,maskrcnn,0,average,"with screws, without 0002/0009",60,72,0.9861,,,,,61,0.4199,1.4022,1.0,0.0,,0.916,0.6305,161,11,70,73,0,0,7
+average,maskrcnn,0,average,without screws,84,0,nan,,,,,0,nan,nan,nan,nan,,nan,nan,398,0,169,171,0,16,42

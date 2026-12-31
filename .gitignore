@@ -1,0 +1,55 @@
+# Virtual environments and caches
+.venv*/
+venv*/
+__pycache__/
+.pytest_cache/
+.vscode/
+
+# CT data, generated dataset, training runs and model weights
+data/
+dataset/
+dataset_trial/
+runs/
+*.pt
+*.pth
+*.nii
+*.nii.gz
+*.npz
+
+# Logs, temporary and backup files
+*.log
+*.tmp
+*backup*
+*.bak
+annotations/demo*
+
+# Results: only small tables. The JSON files of the single runs stay out, because
+# run_experiment.py and maskrcnn.py skip every run that already has one.
+results/*
+!results/real_summary.txt
+!results/extra_analysis/
+!results/real_test/
+!results/real_test_free/
+!results/real_test_maskrcnn/
+!results/real_test_washer/
+results/real_test*/*
+!results/real_test*/*.csv
+!results/real_test*/*.txt
+
+# Figures: only the main ones
+progress/*
+!progress/01_four_styles.png
+!progress/01b_all_metal.png
+!progress/02_spine_mask.png
+!progress/03_screw.png
+!progress/04_placement.txt
+!progress/04_scene.png
+!progress/04b_inside_bone.png
+!progress/05_dataset.png
+!progress/07_matrix.png
+!progress/07_table.csv
+!progress/08_yolo_vs_maskrcnn.png
+!progress/11_real_results.png
+!progress/12_washers_in_ct.png
+!progress/12_yolo_vs_maskrcnn.png
+!progress/10_labels/

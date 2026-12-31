@@ -1,0 +1,257 @@
+{
+ "coordinates": "mm from the CT centre, +x right, +y front, +z head",
+ "screws": [
+  {
+   "patient": "0000",
+   "number": 1,
+   "status": "accepted",
+   "suggested": {
+    "head_mm": [
+     -62.02,
+     -38.88,
+     77.35
+    ],
+    "tip_mm": [
+     6.13,
+     -12.92,
+     74.0
+    ]
+   },
+   "note": "",
+   "head_mm": [
+    -68.54,
+    -41.4,
+    77.79
+   ],
+   "tip_mm": [
+    6.13,
+    -12.92,
+    74.0
+   ]
+  },
+  {
+   "patient": "0001",
+   "number": 1,
+   "status": "accepted",
+   "suggested": {
+    "head_mm": [
+     70.94,
+     -11.39,
+     48.13
+    ],
+    "tip_mm": [
+     -6.36,
+     -11.1,
+     37.7
+    ]
+   },
+   "note": "",
+   "head_mm": [
+    70.35,
+    -11.57,
+    48.65
+   ],
+   "tip_mm": [
+    -6.36,
+    -11.1,
+    37.7
+   ]
+  },
+  {
+   "patient": "0002",
+   "number": 1,
+   "status": "accepted",
+   "suggested": {
+    "head_mm": [
+     -82.93,
+     -35.78,
+     73.68
+    ],
+    "tip_mm": [
+     19.33,
+     -45.56,
+     66.32
+    ]
+   },
+   "note": "",
+   "head_mm": [
+    -84.88,
+    -35.59,
+    73.77
+   ],
+   "tip_mm": [
+    19.33,
+    -45.56,
+    66.32
+   ]
+  },
+  {
+   "patient": "0004",
+   "number": 1,
+   "status": "accepted",
+   "suggested": {
+    "head_mm": [
+     94.32,
+     -43.18,
+     54.15
+    ],
+    "tip_mm": [
+     -7.31,
+     -38.11,
+     47.01
+    ]
+   },
+   "note": "",
+   "head_mm": [
+    94.32,
+    -43.26,
+    54.12
+   ],
+   "tip_mm": [
+    -7.31,
+    -38.11,
+    47.01
+   ]
+  },
+  {
+   "patient": "0008",
+   "number": 1,
+   "status": "accepted",
+   "suggested": {
+    "head_mm": [
+     79.01,
+     -7.41,
+     49.51
+    ],
+    "tip_mm": [
+     -18.3,
+     -8.75,
+     43.52
+    ]
+   },
+   "note": "",
+   "head_mm": [
+    81.55,
+    -7.14,
+    49.33
+   ],
+   "tip_mm": [
+    -18.3,
+    -8.75,
+    43.52
+   ]
+  },
+  {
+   "patient": "0008",
+   "number": 2,
+   "status": "accepted",
+   "suggested": {
+    "head_mm": [
+     59.07,
+     -24.86,
+     34.93
+    ],
+    "tip_mm": [
+     -17.61,
+     -28.5,
+     29.01
+    ]
+   },
+   "note": "",
+   "head_mm": [
+    67.83,
+    -24.29,
+    35.38
+   ],
+   "tip_mm": [
+    -17.61,
+    -28.5,
+    29.01
+   ]
+  },
+  {
+   "patient": "0009",
+   "number": 1,
+   "status": "accepted",
+   "suggested": {
+    "head_mm": [
+     -76.0,
+     -9.03,
+     -16.08
+    ],
+    "tip_mm": [
+     19.43,
+     1.26,
+     -14.09
+    ]
+   },
+   "note": "",
+   "head_mm": [
+    -84.49,
+    -9.68,
+    -16.07
+   ],
+   "tip_mm": [
+    19.43,
+    1.26,
+    -14.09
+   ]
+  },
+  {
+   "patient": "0009",
+   "number": 2,
+   "status": "accepted",
+   "suggested": {
+    "head_mm": [
+     -77.38,
+     -9.08,
+     -8.77
+    ],
+    "tip_mm": [
+     18.75,
+     -0.66,
+     -8.34
+    ]
+   },
+   "note": "",
+   "head_mm": [
+    -85.91,
+    -9.87,
+    -8.02
+   ],
+   "tip_mm": [
+    18.75,
+    -0.66,
+    -8.34
+   ]
+  },
+  {
+   "patient": "0012",
+   "number": 1,
+   "status": "accepted",
+   "suggested": {
+    "head_mm": [
+     71.72,
+     -56.44,
+     36.32
+    ],
+    "tip_mm": [
+     -12.93,
+     -48.71,
+     36.82
+    ]
+   },
+   "note": "new position; please check the head point (washer)",
+   "head_mm": [
+    71.72,
+    -56.44,
+    36.32
+   ],
+   "tip_mm": [
+    -12.93,
+    -48.71,
+    36.82
+   ]
+  }
+ ]
+}

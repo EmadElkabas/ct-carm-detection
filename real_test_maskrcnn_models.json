@@ -1,0 +1,10 @@
+{
+ "frozen": "2026-12-30 00:24:14",
+ "yolo real test already started": false,
+ "models": {
+  "raw_maskrcnn_seed0": "0638b231d2e57b752e182031f4995a9be482d85a61b75e2eb4753d8c5754b331",
+  "processed_maskrcnn_seed0": "207238d4dce74393f59f16d00a498e875828d0d631b81b867f8ba68785c2de2a",
+  "max_maskrcnn_seed0": "fd3f19381301294ed254fbca0c9e476eea754459a4d646ba53df865668a77da0",
+  "average_maskrcnn_seed0": "90bc7a0473523caa571b2403fb027f0da0ea42dda95f4098db53f85a7620cb55"
+ }
+}
